@@ -2,7 +2,7 @@
 
 A secure full-stack platform where users can create, save drafts, and publish wellness sessions with metadata including tags and JSON resource links. Built with React, Node.js, Express, and MongoDB.
 
-🌍 Deployment
+## Live Server
 
 Frontend: https://wellness-session-platform-psi.vercel.app/
 
